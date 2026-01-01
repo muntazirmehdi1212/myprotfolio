@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muntazir Mehdi | Analyst</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+        :root {
+            --bg: #f8f9fa;
+            --text: #1a1a1a;
+            --accent: #2d3436;
+            --secondary: #636e72;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Header Section */
+        header {
+            margin-bottom: 80px;
+            animation: fadeIn 1s ease-in;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .title-tag {
+            font-size: 1.1rem;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 300;
+        }
+
+        /* Bento Grid Layout */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .about-card { grid-column: span 2; }
+        .skills-card { grid-column: span 1; }
+        .full-card { grid-column: span 3; }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        /* Skills Tags */
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background: #eee;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--accent);
+        }
+
+        /* Project Styling */
+        .project-item {
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .project-item:last-child { border: none; }
+
+        .project-name { font-weight: 600; font-size: 1.1rem; }
+        .project-desc { color: var(--secondary); font-size: 0.9rem; }
+
+        /* Contact Section */
+        .contact-footer {
+            margin-top: 100px;
+            text-align: center;
+            border-top: 1px solid #ddd;
+            padding-top: 60px;
+        }
+
+        .email-link {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--text);
+            text-decoration: none;
+            border-bottom: 2px solid var(--text);
+            padding-bottom: 5px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 768px) {
+            .bento-grid { grid-template-columns: 1fr; }
+            .about-card, .skills-card, .full-card { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <p class="title-tag">Portfolio 2026</p>
+            <h1>Muntazir Mehdi</h1>
+            <p style="font-size: 1.2rem; color: var(--secondary);">Financial & Data Analyst // Property Strategist</p>
+        </header>
+
+        <div class="bento-grid">
+            <div class="card about-card">
+                <h2>The Perspective</h2>
+                <p>
+                    I view data as a narrative. With a Bachelor's degree in Mathematics, my foundation is built on logic and precision. I bridge the gap between technical coding (Python/MATLAB) and real-world assets. Whether I am analyzing company equities or providing strategic property advice, my goal is to transform complex variables into clear, profitable decisions.
+                </p>
+            </div>
+
+            <div class="card skills-card">
+                <h2>Expertise</h2>
+                <div class="skill-list">
+                    <span class="tag">Mathematics</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Data Analysis</span>
+                    <span class="tag">Property Advisory</span>
+                    <span class="tag">AutoCAD</span>
+                    <span class="tag">Machine Learning</span>
+                </div>
+            </div>
+
+            <div class="card full-card">
+                <h2>Academic Journey</h2>
+                <div class="project-item">
+                    <div>
+                        <div class="project-name">Bachelor in Mathematics</div>
+                        <div class="project-desc">Pure Logic & Statistical Foundation</div>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div>
+                        <div class="project-name">Machine Learning Specialization</div>
+                        <div class="project-desc">BZU (Bahauddin Zakariya University)</div>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div>
+                        <div class="project-name">Professional Certifications</div>
+                        <div class="project-desc">AutoCAD, MATLAB, Python (Coursera) | MS Office (Microsoft Learn)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card full-card">
+                <h2>Selected Works</h2>
+                <div class="project-item">
+                    <span><b>Annual Financial Analysis</b> - Corporate reporting and data visualization.</span>
+                </div>
+                <div class="project-item">
+                    <span><b>Property Strategy Portfolio</b> - Investment suggestions and market trend analysis.</span>
+                </div>
+                <div class="project-item">
+                    <span><b>Equity Research</b> - In-depth reporting on company market valuations.</span>
+                </div>
+            </div>
+        </div>
+
+        <footer class="contact-footer">
+            <h2>Let's talk about your next project</h2>
+            <p style="margin-bottom: 30px;">Currently accepting new analytical and advisory roles.</p>
+            <a href="mailto:m512mehdi@gmail.com" class="email-link">m512mehdi@gmail.com</a>
+            <p style="margin-top: 20px; font-weight: 600;">+92 315 7354372</p>
+        </footer>
+    </div>
+
+</body>
+</html>
